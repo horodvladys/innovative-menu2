@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Pick a Color</h1>
+            <p>Click <q>More Colors</q> to view more options</p>
+        </header>
+        <main>
+            <div class="menu-wrapper">
+                <menu>
+                    <li><button data-product="Black" onclick="show(this)">Black</button></li>
+                    <li><button data-product="Cerise" onclick="show(this)">Cerise</button></li>
+                    <li><button data-product="Meringue" onclick="show(this)">Meringue</button></li>
+                    <li><button data-product="Volcanic" onclick="show(this)">Volcanic</button></li>
+                    <li><button data-product="Garnet" onclick="show(this)">Garnet</button></li>
+                    <li><button data-product="Nector" onclick="show(this)">Nector</button></li>
+                </menu>
+                <button class="menu-button" onclick="revolve()">More Colors</button>
+            </div>
+            <figure>
+                <img src="./assets/nector.jpg"
+                    alt="Cast Iron Casserole" data-product="Nector">
+                <img src="./assets/cerise.jpg"
+                    alt="Cast Iron Casserole" data-product="Cerise">
+                <img src="./assets/volcanic.jpg"
+                    alt="Cast Iron Casserole" data-product="Volcanic">
+                <img src="./assets/meringue.jpg"
+                    alt="Cast Iron Casserole" data-product="Meringue">
+                <img src="./assets/black.jpg"
+                    alt="Cast Iron Casserole" data-product="Black">
+                <img src="./assets/garnet.jpg"
+                    alt="Cast Iron Casserole" data-product="Garnet">
+            </figure>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
